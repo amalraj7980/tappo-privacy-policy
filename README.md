@@ -1,6 +1,6 @@
 # Tappo Privacy Policy (GitHub Pages)
 
-Static privacy policy site for **Tappo – Daily Expense Tracker** (`com.amalraj.tappo`) for Google Play Console / App Store privacy URL.
+Static privacy policy site for **Tappo – Daily Expense Tracker** for Google Play Console / App Store privacy URL.
 
 This repository is separate from the Tappo app project. It does not modify that project.
 
